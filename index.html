@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitcount:wght@100..900&family=Sora:wght@100..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Portfólio - Clarice Moura Lacerda</title>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrapper">
+      <h1 class="logo">CLARICE<span class="realce">LACERDA</span></h1>
+
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+      <nav class="navbar">
+        <a href="#home">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-img">
+        <img
+          src="fotoClarice.png"
+          alt="Foto de perfil - Clarice Moura Lacerda"
+          class="profile-img"
+        />
+      </div>
+      <div class="hero-text">
+        <h2><span class="typed-text" id="typed"></span></h2>
+        <p>
+          Sou Clarice Moura Lacerda, estudante do Colégio Cotemig (unidade Barroca) cursando 
+          o segundo ano do ensino médio integrado com técnico em Informática. 
+          Meu objetivo é obter uma vaga de estágio na área de Tecnologia da Informação (TI)
+          para ampliar meus conhecimentos sobre o mercado e crescer como profissional.
+        </p>
+        <a href="#projetos" class="btn btn-primary">Ver meus projetos</a>
+        <button class="btn btn-primary" id="openModalBtn" style="margin-left: 10px;">Contato Rápido</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="section">
+    <div class="container">
+      <h2 class="section-title">Sobre mim</h2>
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="ChatGPT Image 13 de set. de 2025, 11_30_44.png" alt="Clarice Moura Lacerda">
+        </div>
+        <div class="about-content">
+          <h3>Profissional em Desenvolvimento</h3>
+          <p>
+            Sou uma estudante dedicada de Informática com foco em desenvolvimento front-end e 
+            soluções tecnológicas inovadoras. Atualmente, busco minha primeira oportunidade no 
+            mercado de trabalho para aplicar e expandir meus conhecimentos técnicos.
+          </p>
+          <p>
+            Possuo inglês fluente (com previsão de conclusão do curso na MINDS em dezembro de 2025) 
+            e espanhol intermediário, o que me permite compreender documentações técnicas e 
+            comunicar-me em contextos internacionais.
+          </p>
+          <p>
+            Participei de eventos importantes como o Minas Summit 2025 e atuei como voluntária 
+            no "Dia D Carreiras" do Colégio Cotemig, experiências que ampliaram minha visão 
+            sobre o mercado de tecnologia e desenvolvimento profissional.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Minhas Skills</h2>
+      <div class="skills-container">
+        <div class="skills-category">
+          <h3>Hard Skills</h3>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <i class="devicon-html5-plain colored"></i>
+              <span>HTML5</span>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-css3-plain colored"></i>
+              <span>CSS3</span>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-javascript-plain colored"></i>
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-figma-plain colored"></i>
+              <span>Figma</span>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-file-excel"></i>
+              <span>Pacote Office</span>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-canva-original"></i>
+              <span>Canva</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skills-category">
+          <h3>Soft Skills</h3>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <i class="fas fa-lightbulb"></i>
+              <span>Criatividade</span>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-search"></i>
+              <span>Curiosidade</span>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-book-reader"></i>
+              <span>Leitura</span>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-handshake"></i>
+              <span>Responsabilidade</span>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-paint-brush"></i>
+              <span>Arte/Design</span>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-comments"></i>
+              <span>Comunicação</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos" class="section">
+    <div class="container">
+      <h2 class="section-title">Meus Projetos</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="belara.png" alt="Projeto 1" class="project-img">
+          <div class="project-content">
+            <h3>Belara</h3>
+            <p>Site reproduzido utilizando as propriedades: Position,Display inline-block/none, Pseudo classes e combinadores de CSS.</p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/lacerdamc/belalara"><i class="fab fa-github"></i> Código</a>
+              <a href="file:///C:/Users/Hearthz%20Gaming/OneDrive%20-%20COTEMIG%20-%20Col%C3%A9gio%20e%20Faculdade/frontend/Reprodu%C3%A7%C3%A3o%20site/index.html"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <img src="fundo.png" alt="Projeto 2" class="project-img">
+          <div class="project-content">
+            <h3>Site de e-commerce</h3>
+            <p>Projeto feito para a aula de front end de uma loja criada por mim.</p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/lacerdamc/Site-E-commerce"><i class="fab fa-github"></i> Código</a>
+              <a href="http://127.0.0.1:5500/mantra.html"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <img src="BITMAP.png" alt="Projeto 3" class="project-img">
+          <div class="project-content">
+            <h3>Bitmap Photography Multi</h3>
+            <p>Projeto para a aula de front end utilizando DISPLAY FLEX.</p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/lacerdamc/Bitmap-Photographi-Mullti"><i class="fab fa-github"></i> Código</a>
+              <a href="file:///C:/Users/Hearthz%20Gaming/OneDrive%20-%20COTEMIG%20-%20Col%C3%A9gio%20e%20Faculdade/frontend/reprodu%C3%A7%C3%A3o2etapasusu/index1.html"><i class="fas fa-external-link-alt"></i>Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="github-section">
+    <div class="container github-container">
+      <h2 class="section-title">Meu GitHub</h2>
+      <p>Confira meus repositórios e acompanhe meus projetos e evolução no desenvolvimento.</p>
+      <a href="https://github.com/lacerdamc" target="_blank" class="github-link">
+        <i class="fab fa-github"></i> Acessar GitHub
+      </a>
+    </div>
+  </section>
+
+  <section id="contato" class="section">
+    <div class="container">
+      <h2 class="section-title">Contato</h2>
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <h3>E-mail</h3>
+          <p><a href="mailto:claricemouralacerdatrabalho@gmail.com">claricemouralacerdatrabalho@gmail.com</a></p>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <h3>Telefone</h3>
+          <p><a href="tel:+5531986433083">(31) 98643-3083</a></p>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>Localização</h3>
+          <p>Belo Horizonte, MG</p>
+        </div>
+      </div>
+      
+      <div class="contact-form">
+        <h3>Envie uma mensagem</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Telefone</label>
+            <input type="tel" id="phone" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Enviar Mensagem</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <h3 class="footer-logo">CLARICE<span class="realce">LACERDA</span></h3>
+          <p>Estudante de Informática em busca de oportunidades para crescer profissionalmente na área de tecnologia.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h3>Links Rápidos</h3>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-social">
+          <h3>Conecte-se</h3>
+          <div class="social-icons">
+            <a href="https://github.com/lacerdamc" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/claricemlacerda?igsh=czc0bmI2eGVwZzN6"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="copyright">
+        <p>&copy; 2025 Clarice Moura Lacerda. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="contactModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Contato Rápido</h2>
+      <p>Preencha o formulário abaixo e entrarei em contato o mais breve possível.</p>
+      <form id="quickContactForm">
+        <div class="form-group">
+          <label for="modalName">Nome</label>
+          <input type="text" id="modalName" required>
+        </div>
+        <div class="form-group">
+          <label for="modalEmail">E-mail</label>
+          <input type="email" id="modalEmail" required>
+        </div>
+        <div class="form-group">
+          <label for="modalSubject">Assunto</label>
+          <input type="text" id="modalSubject" required>
+        </div>
+        <div class="form-group">
+          <label for="modalMessage">Mensagem</label>
+          <textarea id="modalMessage" rows="4" required></textarea>
+        </div>
+        <form action="https://formsubmit.co/12401862@aluno.cotemig.com.br" method="POST">
+          <input type="text" name="name" required>
+          <input type="email" name="email" required>
+          <button type="submit" class="submit-btn">Enviar Mensagem</button>
+     </form>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
